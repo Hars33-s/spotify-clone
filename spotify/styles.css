@@ -1,0 +1,254 @@
+/* General Page Setup */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navigation Bar */
+.navbar {
+  background: black;
+  color: white;
+  display: flex;
+ 
+  align-items: center;
+  padding: 12px 24px;
+}
+/* Add Song Button */
+.add-btn {
+  background: #1DB954;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 15px;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background: #1ed760;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background-color: white;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: black;
+}
+
+/* Form Styles */
+#song-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+#song-form input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+#song-form input:focus {
+  outline: none;
+  border-color: #1DB954;
+}
+
+#song-form button {
+  background: #1DB954;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#song-form button:hover {
+  background: #1ed760;
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-left img {
+  height: 32px;
+}
+
+.brand-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
+
+/* Nav Links */
+.nav-right a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-right a:hover {
+  color: #1db954;
+}
+
+/* Main Container */
+.container {
+  flex: 1;
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  padding: 24px;
+  background-image: url(https://img.freepik.com/free-vector/gradient-karaoke-background_23-2150970019.jpg);
+}
+
+/* Block with Banner + List */
+.song-block {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  max-width: 800px;
+  height: ;
+}
+
+.song-banner img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.song-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.song-list li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.song-list li:hover {
+  background: #f1f1f1;
+}
+
+.song-list li:last-child {
+  border-bottom: none;
+}
+
+.number {
+  width: 20px;
+  font-weight: 600;
+}
+
+.title {
+  font-weight: 500;
+}
+
+.artist {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Bottom Player Bar */
+.bottom-player {
+  background: #111;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 16px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 150px;
+  box-sizing: border-box;
+}
+
+.slider {
+  width: 80vh;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  margin-bottom: auto;
+}
+
+.play-btn {
+  background: #1db954;
+  border: none;
+  color: white;
+  font-size: 18px;
+  padding: 10px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.play-btn:hover {
+  background: #1ed760;
+}
+
+/* Bottom text aligned left */
+.bottom-text {
+  align-self: flex-start;
+  margin-top: auto;
+  font-size: 14px;
+  color: #ccc;
+}
